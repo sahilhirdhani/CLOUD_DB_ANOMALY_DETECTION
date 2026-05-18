@@ -1,0 +1,28 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Generated presentations
+Cloud_Anomaly_Detection_Project.pptx
+Comprehensive_Cloud_Anomaly_Presentation.pptx
+Executive_Cloud_Anomaly_Presentation.pptx
+Final_Executive_Cloud_Anomaly_Presentation.pptx
+Harnessing-Generative-AI-for-Anomaly-Detection-in-Distributed-Cloud-Databases.pptx
+Premium_Anomaly_Presentation.pptx
+Structured_Cloud_Anomaly_Presentation.pptx
+
+# Generated outputs
+*.png
+stream_results.csv
+multivariate_results.csv
+test.txt
+label.txt
+check.py
+
+# IDE/OS
+.DS_Store
+*.swp
+*.swo
